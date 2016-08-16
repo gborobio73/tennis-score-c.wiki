@@ -1,5 +1,5 @@
 # Tennis Score for Pebble
-==================
+
 Do you play tennis and own a Pebble watch? Now you can keep track of the score in your wrist!
 
 **Tennis Score** for Pebble tracks points, games, sets and who is serving. Update the score by pressing a button; undo available. Choose between best of 3 or 5 sets; tiebreak for all sets. Shows current time and match duration.
