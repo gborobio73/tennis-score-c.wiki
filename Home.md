@@ -1,4 +1,4 @@
-Tennis Score for Pebble
+# Tennis Score for Pebble
 ==================
 Do you play tennis and own a Pebble watch? Now you can keep track of the score in your wrist!
 
@@ -41,15 +41,15 @@ Use [buttons](http://i.imgur.com/4i9NeDU.jpg) to track the score :
 
 ## Screenshots
 
-![](screenshots/pebble-time-round-black-menu.png)
+![](https://raw.githubusercontent.com/gborobio73/tennis-score-c/development/screenshots/pebble-time-round-black-menu.png)
 
-![](screenshots/pebble-time-round-red-score.png)
+![](https://raw.githubusercontent.com/gborobio73/tennis-score-c/development/screenshots/pebble-time-round-red-score.png)
 
-![](screenshots/pebble-time-red-menu.png)
+![](https://raw.githubusercontent.com/gborobio73/tennis-score-c/development/screenshots/pebble-time-red-menu.png)
 
-![](screenshots/pebble-time-black_score.png)
+![](https://raw.githubusercontent.com/gborobio73/tennis-score-c/development/screenshots/pebble-time-black_score.png)
 
-![](screenshots/pebble-orange-score.png)
+![](https://raw.githubusercontent.com/gborobio73/tennis-score-c/development/screenshots/pebble-orange-score.png)
 
 ## About
 
